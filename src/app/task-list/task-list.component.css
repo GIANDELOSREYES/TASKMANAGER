@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(Inter-VariableFont_opsz\,wght.ttf);
+}
+
+#checked:checked + label{
+  text-decoration: line-through;
+}
+
+label{
+  margin-left: 5px;
+}
+
+.table{
+  width: 60%;
+  justify-self: center;
+}
+
+th{
+  font-family: 'Inter', sans-serif;
+  color: rgb(211, 117, 211)
+}

@@ -1,0 +1,28 @@
+.form-control{
+    margin-top: 10rem;
+    width: 50%;
+}
+
+.inputDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+button{
+    height: 2.2rem;
+    margin-top: 10rem;
+    background-color: rgb(211, 117, 211);
+    border: 3px solid rgb(211, 117, 211);
+    color: #FDFD96;
+    font-family: 'Inter', sans-serif;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+
+}
+
+.form-control:focus{
+    box-shadow: none;
+    border-color: #FDFD96;
+}

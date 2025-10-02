@@ -1,0 +1,18 @@
+<table class="table table-striped" *ngIf="tasks.length > 0; else noTasks" style="margin-top: 5rem;">
+    <thead>
+        <th>Task Name</th>
+    </thead>
+    <tbody>
+        <tr *ngFor="let t of tasks">
+            <td><input type="checkbox" id="checked"><label id="text">{{t}}</label></td>
+        </tr>
+        <tr>
+            <td style="font-weight: 600;">Total Tasks: {{totalTask}}</td>
+        </tr>
+    </tbody>
+
+</table>
+
+<ng-template #noTasks>
+    <h4 style="margin-top: 5rem; text-align: center;">Your Task Board is empty! Way to go...</h4>
+</ng-template>

@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(Inter-VariableFont_opsz\,wght.ttf);
+}
+
+.navbar{
+    background-color: #FDFD96;
+}
+
+.navbar-brand{
+    color: rgb(211, 117, 211);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
